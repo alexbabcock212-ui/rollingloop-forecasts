@@ -135,6 +135,11 @@ Across the season, the scoreboard shows:
 
 **Every forecast is scored, including the misses.** We do not remove or hide forecasts that went badly.
 
+**Change, November 29, 2026, track record page** (no change to how forecasts are made or scored): The scoreboard is now the track record page, at rollingloop.ca/track-record. It is built by `pipeline/build_track_record.py` from the scores that `pipeline/score.py` writes, and it lists every scored lock-week forecast, misses included. It adds two views of the same scores:
+
+- **By film size.** Scored films are grouped by their actual opening: under $25 million, $25 million to $75 million, and $75 million or more, the bands of our size backtest (`pipeline/backtest_by_size.py`). Each group shows the range hit rate and the median P50 error of our forecast and of the comps benchmark, on the same films. A group with no scored films shows no figures.
+- **Against the trades.** Where a trade outlet published an opening-weekend forecast for a film before 00:00 UTC on its opening Friday, we may enter it by hand, with a link to the page that published it, in `data/curated/trade_forecasts.csv`. Only that outlet's latest such forecast for the film counts. We show whether the actual landed inside the outlet's range and inside ours, on the same films. We show the outlet's miss only when it published a single figure; we never turn a range into a single figure. We never collect these forecasts by automated means.
+
 ## 8. Data sources
 
 - Film details and release dates: TMDB. *This product uses the TMDB API but is not endorsed or certified by TMDB.*
