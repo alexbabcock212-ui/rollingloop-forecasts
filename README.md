@@ -4,7 +4,7 @@ The public, timestamped log of every Rolling Loop forecast and its score.
 
 - `forecasts.csv`: one row per forecast (opening weekends, streaming dates, awards), with its
   p10/p50/p90 range or probability, the model version and the time it was made.
-- `scores.csv`: one row per scored forecast, with the actual result, its source and the error.
+- `scores.csv`: one row per scored forecast, with the actual result, its source and the error. A corrected score is a new row with the same `forecast_id`, and the newest row counts.
 - `METHOD.md`: the published forecasting and scoring rules.
 
 Rows are append-only: no row is ever edited or deleted. A correction is a new row whose note says

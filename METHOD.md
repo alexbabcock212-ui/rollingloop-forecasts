@@ -159,6 +159,9 @@ Across the season, the scoreboard shows:
 - **By film size.** Scored films are grouped by their actual opening: under $25 million, $25 million to $75 million, and $75 million or more, the bands of our size backtest (`pipeline/backtest_by_size.py`). Each group shows the range hit rate and the median P50 error of our forecast and of the comps benchmark, on the same films. A group with no scored films shows no figures.
 - **Against the trades.** Where a trade outlet published an opening-weekend forecast for a film before 00:00 UTC on its opening Friday, we may enter it by hand, with a link to the page that published it, in `data/curated/trade_forecasts.csv`. Only that outlet's latest such forecast for the film counts. We show whether the actual landed inside the outlet's range and inside ours, on the same films. We show the outlet's miss only when it published a single figure; we never turn a range into a single figure. We never collect these forecasts by automated means.
 
+**Change, December 18, 2026, Zero A.D. actual** (no change to how forecasts are made): On December 15 we scored Zero A.D.: The Birth of Christ on $14,024,467, which was Sunday's studio estimate, not the Monday figure section 6 requires. The Monday figure is $14,436,128. We added a corrected score for each of its four forecasts; the first scores stay in the log, and the newest score for a forecast is the one that counts. No range result changed. Each actual is now marked as a Monday figure or a Sunday estimate, and only a Monday figure is scored.
+<!-- source: forecasts/inputs/actuals_2026-12-11.csv; pipeline/score.py (check_actual, run); pipeline/forecast_ow.py (latest_scores) -->
+
 ## 8. Data sources
 
 - Film details and release dates: TMDB. *This product uses the TMDB API but is not endorsed or certified by TMDB.*
