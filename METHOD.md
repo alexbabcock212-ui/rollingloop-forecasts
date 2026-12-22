@@ -162,6 +162,13 @@ Across the season, the scoreboard shows:
 **Change, December 18, 2026, Zero A.D. actual** (no change to how forecasts are made): On December 15 we scored Zero A.D.: The Birth of Christ on $14,024,467, which was Sunday's studio estimate, not the Monday figure section 6 requires. The Monday figure is $14,436,128. We added a corrected score for each of its four forecasts; the first scores stay in the log, and the newest score for a forecast is the one that counts. No range result changed. Each actual is now marked as a Monday figure or a Sunday estimate, and only a Monday figure is scored.
 <!-- source: forecasts/inputs/actuals_2026-12-11.csv; pipeline/score.py (check_actual, run); pipeline/forecast_ow.py (latest_scores) -->
 
+**Change, December 22, 2026, seasons** (no change to how forecasts are made or scored): The track record page now also shows our results by season. A season is a calendar quarter, and a film belongs to the season its opening Friday falls in. Season 1 is January to March 2027; films that opened before January 1, 2027 count only in the all-time figures. The all-time view stays as it was.
+
+- **What a season shows.** The range hit rate and the median P50 error of our published lock-week forecasts for that season's films, and every one of those forecasts, misses included. Films in 600 to 1,999 theatres are listed separately, as in the all-time view.
+- **Models on the same films.** For films in 2,000 or more theatres with a published lock-week forecast, a v1 forecast and a comps benchmark, we show each model's range hit rate and median P50 error on exactly those films. The newer model, v2, is shown only when it has a forecast for every one of them.
+- **When a season appears.** A season is listed once the first lock-week forecast for one of its films is scored, and past seasons stay available.
+<!-- source: pipeline/seasons.py; pipeline/score.py (season_blocks, same_films_block); pipeline/build_track_record.py (season_view) -->
+
 ## 8. Data sources
 
 - Film details and release dates: TMDB. *This product uses the TMDB API but is not endorsed or certified by TMDB.*
