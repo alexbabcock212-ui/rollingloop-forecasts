@@ -14,6 +14,15 @@ This repository is updated automatically from the Rolling Loop source repo, and 
 checked to only add rows. Its git history is the audit trail: each commit shows exactly when a
 forecast became public.
 
-Method: https://rollingloop.ca/method.html
+## Using this data
+
+The forecasts and scores (`forecasts.csv`, `scores.csv`) are free to use, including commercially, under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit "Rolling Loop" and link to https://rollingloop.ca.
+Market prices in `market_at_lock.csv` belong to the markets they came from and are not covered by that licence.
+
+- Website: https://rollingloop.ca
+- Track record: https://rollingloop.ca/track-record
+- Charts for press: https://rollingloop.ca/press
+- Method: https://rollingloop.ca/method.html
 
 This product uses the TMDB API but is not endorsed or certified by TMDB.
