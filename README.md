@@ -18,6 +18,7 @@ forecast became public.
 
 The forecasts and scores (`forecasts.csv`, `scores.csv`) are free to use, including commercially, under
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit "Rolling Loop" and link to https://rollingloop.ca.
+Trade projections quoted in the `inputs` column belong to the outlets named there and are not covered by that licence.
 Market prices in `market_at_lock.csv`, and market medians quoted in the `inputs` column of `forecasts.csv`, belong to
 the markets they came from and are not covered by that licence.
 
